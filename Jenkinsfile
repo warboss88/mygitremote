@@ -1,1 +1,15 @@
-From k8s.gcr.io/ingress-nginx/controller:v1.12.8
+pipeline {
+  agent any
+
+  environment {
+    APP_NAME = "webhook test"
+  }
+
+  stages{
+    stage ('hello') {
+      echo 'Hello world!!'
+    }
+  }
+
+  
+}
